@@ -1,0 +1,115 @@
+{
+  "name": "plain",
+  "augmentation": "geometry only",
+  "seed": 0,
+  "parameters": 178627,
+  "temperature": 0.7065,
+  "threshold": 0.9313,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 3.0305,
+      "val_accuracy": 0.322,
+      "val_macro_recall": 0.1702,
+      "seconds": 43.1
+    },
+    {
+      "epoch": 2,
+      "loss": 1.6922,
+      "val_accuracy": 0.6121,
+      "val_macro_recall": 0.4281,
+      "seconds": 44.3
+    },
+    {
+      "epoch": 3,
+      "loss": 0.8492,
+      "val_accuracy": 0.8892,
+      "val_macro_recall": 0.8063,
+      "seconds": 51.3
+    },
+    {
+      "epoch": 4,
+      "loss": 0.5831,
+      "val_accuracy": 0.9572,
+      "val_macro_recall": 0.9242,
+      "seconds": 48.8
+    },
+    {
+      "epoch": 5,
+      "loss": 0.5142,
+      "val_accuracy": 0.954,
+      "val_macro_recall": 0.919,
+      "seconds": 55.2
+    },
+    {
+      "epoch": 6,
+      "loss": 0.4806,
+      "val_accuracy": 0.9858,
+      "val_macro_recall": 0.9733,
+      "seconds": 53.0
+    },
+    {
+      "epoch": 7,
+      "loss": 0.4632,
+      "val_accuracy": 0.982,
+      "val_macro_recall": 0.9642,
+      "seconds": 52.4
+    },
+    {
+      "epoch": 8,
+      "loss": 0.4505,
+      "val_accuracy": 0.9843,
+      "val_macro_recall": 0.9723,
+      "seconds": 47.7
+    },
+    {
+      "epoch": 9,
+      "loss": 0.4379,
+      "val_accuracy": 0.9864,
+      "val_macro_recall": 0.9766,
+      "seconds": 49.0
+    },
+    {
+      "epoch": 10,
+      "loss": 0.432,
+      "val_accuracy": 0.9884,
+      "val_macro_recall": 0.9806,
+      "seconds": 47.0
+    },
+    {
+      "epoch": 11,
+      "loss": 0.4275,
+      "val_accuracy": 0.9877,
+      "val_macro_recall": 0.9769,
+      "seconds": 44.1
+    },
+    {
+      "epoch": 12,
+      "loss": 0.4233,
+      "val_accuracy": 0.99,
+      "val_macro_recall": 0.9817,
+      "seconds": 38.0
+    },
+    {
+      "epoch": 13,
+      "loss": 0.4207,
+      "val_accuracy": 0.9894,
+      "val_macro_recall": 0.9814,
+      "seconds": 39.6
+    },
+    {
+      "epoch": 14,
+      "loss": 0.4193,
+      "val_accuracy": 0.99,
+      "val_macro_recall": 0.982,
+      "seconds": 40.8
+    },
+    {
+      "epoch": 15,
+      "loss": 0.4186,
+      "val_accuracy": 0.9896,
+      "val_macro_recall": 0.9804,
+      "seconds": 37.3
+    }
+  ]
+}

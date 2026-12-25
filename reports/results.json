@@ -1,0 +1,304 @@
+{
+  "robust": {
+    "clean": {
+      "accuracy": 0.9826,
+      "answered": 0.879,
+      "accuracy_when_sure": 0.9997,
+      "interval": [
+        0.9802,
+        0.9849
+      ],
+      "macro_recall": 0.9787
+    },
+    "confusions": [
+      {
+        "sign": "Right of way at next junction",
+        "mistaken_for": "Beware of ice or snow",
+        "times": 23
+      },
+      {
+        "sign": "Double curve",
+        "mistaken_for": "Wild animals crossing",
+        "times": 23
+      },
+      {
+        "sign": "Speed limit 70",
+        "mistaken_for": "Speed limit 30",
+        "times": 12
+      },
+      {
+        "sign": "Speed limit 60",
+        "mistaken_for": "Speed limit 80",
+        "times": 12
+      },
+      {
+        "sign": "General caution",
+        "mistaken_for": "Pedestrians",
+        "times": 11
+      }
+    ],
+    "conditions": {
+      "fog": {
+        "0.25": {
+          "accuracy": 0.976,
+          "answered": 0.8617,
+          "accuracy_when_sure": 0.9994
+        },
+        "0.5": {
+          "accuracy": 0.9458,
+          "answered": 0.787,
+          "accuracy_when_sure": 0.998
+        },
+        "0.75": {
+          "accuracy": 0.8476,
+          "answered": 0.6362,
+          "accuracy_when_sure": 0.9964
+        },
+        "1.0": {
+          "accuracy": 0.6287,
+          "answered": 0.377,
+          "accuracy_when_sure": 0.9897
+        }
+      },
+      "motion_blur": {
+        "0.25": {
+          "accuracy": 0.9595,
+          "answered": 0.7935,
+          "accuracy_when_sure": 0.9987
+        },
+        "0.5": {
+          "accuracy": 0.7612,
+          "answered": 0.4249,
+          "accuracy_when_sure": 0.9762
+        },
+        "0.75": {
+          "accuracy": 0.614,
+          "answered": 0.3643,
+          "accuracy_when_sure": 0.9107
+        },
+        "1.0": {
+          "accuracy": 0.479,
+          "answered": 0.291,
+          "accuracy_when_sure": 0.7673
+        }
+      },
+      "low_resolution": {
+        "0.25": {
+          "accuracy": 0.9751,
+          "answered": 0.856,
+          "accuracy_when_sure": 0.9994
+        },
+        "0.5": {
+          "accuracy": 0.9692,
+          "answered": 0.8433,
+          "accuracy_when_sure": 0.9992
+        },
+        "0.75": {
+          "accuracy": 0.9478,
+          "answered": 0.7726,
+          "accuracy_when_sure": 0.9978
+        },
+        "1.0": {
+          "accuracy": 0.6661,
+          "answered": 0.3166,
+          "accuracy_when_sure": 0.9717
+        }
+      },
+      "darkness": {
+        "0.25": {
+          "accuracy": 0.9831,
+          "answered": 0.8775,
+          "accuracy_when_sure": 0.9997
+        },
+        "0.5": {
+          "accuracy": 0.9784,
+          "answered": 0.8694,
+          "accuracy_when_sure": 0.9995
+        },
+        "0.75": {
+          "accuracy": 0.9512,
+          "answered": 0.799,
+          "accuracy_when_sure": 0.9983
+        },
+        "1.0": {
+          "accuracy": 0.5785,
+          "answered": 0.2768,
+          "accuracy_when_sure": 0.9868
+        }
+      },
+      "stickers": {
+        "0.25": {
+          "accuracy": 0.9408,
+          "answered": 0.7336,
+          "accuracy_when_sure": 0.9972
+        },
+        "0.5": {
+          "accuracy": 0.8289,
+          "answered": 0.4368,
+          "accuracy_when_sure": 0.9955
+        },
+        "0.75": {
+          "accuracy": 0.6631,
+          "answered": 0.1966,
+          "accuracy_when_sure": 0.9928
+        },
+        "1.0": {
+          "accuracy": 0.4759,
+          "answered": 0.0726,
+          "accuracy_when_sure": 0.9793
+        }
+      }
+    }
+  },
+  "plain": {
+    "clean": {
+      "accuracy": 0.9794,
+      "answered": 0.9258,
+      "accuracy_when_sure": 0.9987,
+      "interval": [
+        0.977,
+        0.9819
+      ],
+      "macro_recall": 0.9696
+    },
+    "confusions": [
+      {
+        "sign": "Right of way at next junction",
+        "mistaken_for": "Beware of ice or snow",
+        "times": 33
+      },
+      {
+        "sign": "Speed limit 100",
+        "mistaken_for": "Speed limit 80",
+        "times": 27
+      },
+      {
+        "sign": "Pedestrians",
+        "mistaken_for": "Children crossing",
+        "times": 25
+      },
+      {
+        "sign": "Priority road",
+        "mistaken_for": "Yield",
+        "times": 14
+      },
+      {
+        "sign": "No passing",
+        "mistaken_for": "No passing for heavy vehicles",
+        "times": 12
+      }
+    ],
+    "conditions": {
+      "fog": {
+        "0.25": {
+          "accuracy": 0.9728,
+          "answered": 0.9097,
+          "accuracy_when_sure": 0.9979
+        },
+        "0.5": {
+          "accuracy": 0.9337,
+          "answered": 0.8287,
+          "accuracy_when_sure": 0.9971
+        },
+        "0.75": {
+          "accuracy": 0.824,
+          "answered": 0.6519,
+          "accuracy_when_sure": 0.9953
+        },
+        "1.0": {
+          "accuracy": 0.5723,
+          "answered": 0.3633,
+          "accuracy_when_sure": 0.9847
+        }
+      },
+      "motion_blur": {
+        "0.25": {
+          "accuracy": 0.9595,
+          "answered": 0.8766,
+          "accuracy_when_sure": 0.9964
+        },
+        "0.5": {
+          "accuracy": 0.8206,
+          "answered": 0.5417,
+          "accuracy_when_sure": 0.9784
+        },
+        "0.75": {
+          "accuracy": 0.6764,
+          "answered": 0.4711,
+          "accuracy_when_sure": 0.9313
+        },
+        "1.0": {
+          "accuracy": 0.5416,
+          "answered": 0.3856,
+          "accuracy_when_sure": 0.8094
+        }
+      },
+      "low_resolution": {
+        "0.25": {
+          "accuracy": 0.9747,
+          "answered": 0.9131,
+          "accuracy_when_sure": 0.9984
+        },
+        "0.5": {
+          "accuracy": 0.9719,
+          "answered": 0.9056,
+          "accuracy_when_sure": 0.9978
+        },
+        "0.75": {
+          "accuracy": 0.9545,
+          "answered": 0.858,
+          "accuracy_when_sure": 0.997
+        },
+        "1.0": {
+          "accuracy": 0.7214,
+          "answered": 0.4397,
+          "accuracy_when_sure": 0.9719
+        }
+      },
+      "darkness": {
+        "0.25": {
+          "accuracy": 0.9778,
+          "answered": 0.9203,
+          "accuracy_when_sure": 0.9987
+        },
+        "0.5": {
+          "accuracy": 0.9686,
+          "answered": 0.8954,
+          "accuracy_when_sure": 0.9981
+        },
+        "0.75": {
+          "accuracy": 0.8937,
+          "answered": 0.7371,
+          "accuracy_when_sure": 0.9968
+        },
+        "1.0": {
+          "accuracy": 0.3393,
+          "answered": 0.0964,
+          "accuracy_when_sure": 0.977
+        }
+      },
+      "stickers": {
+        "0.25": {
+          "accuracy": 0.8852,
+          "answered": 0.6656,
+          "accuracy_when_sure": 0.9951
+        },
+        "0.5": {
+          "accuracy": 0.7051,
+          "answered": 0.3454,
+          "accuracy_when_sure": 0.9885
+        },
+        "0.75": {
+          "accuracy": 0.4832,
+          "answered": 0.1419,
+          "accuracy_when_sure": 0.9788
+        },
+        "1.0": {
+          "accuracy": 0.2961,
+          "answered": 0.0524,
+          "accuracy_when_sure": 0.923
+        }
+      }
+    }
+  }
+}

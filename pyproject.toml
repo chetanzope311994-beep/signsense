@@ -1,0 +1,15 @@
+[project]
+name = "signsense"
+version = "1.0.0"
+description = "Road sign recognition that shows its evidence, says when it is not sure, and is tested in bad conditions."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
